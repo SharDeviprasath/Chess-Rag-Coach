@@ -1,0 +1,8 @@
+{
+  "name": "Chess Games RAG Coach",
+  "description": "An interactive, full-stack RAG (Retrieval-Augmented Generation) chess mentor and game explorer. Employs vector semantic search to retrieve matching games from Sharvesh's online match history and generates grandmaster-level coaching explanations using Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
